@@ -1,0 +1,449 @@
+{
+	"schemaVersion": 2,
+	"generatedAt": "2026-11-10T23:35:08.766Z",
+	"title": "Design System: Eduardo & Maiara",
+	"extensions": {
+		"colorMeta": {
+			"noite": {
+				"role": "neutral",
+				"displayName": "Noite",
+				"canonical": "#1F1F1D",
+				"oklch": "oklch(23.9% 0.004 106.7)",
+				"tonalRamp": [
+					"#0b0b0a",
+					"#262625",
+					"#454543",
+					"#666664",
+					"#898987",
+					"#aeaeac",
+					"#d1d1d0",
+					"#eeeeee"
+				]
+			},
+			"linho": {
+				"role": "neutral",
+				"displayName": "Linho",
+				"canonical": "#F4F2EF",
+				"oklch": "oklch(96.2% 0.005 78.3)",
+				"tonalRamp": [
+					"#0c0b0a",
+					"#272624",
+					"#464542",
+					"#676663",
+					"#8b8986",
+					"#afaeab",
+					"#d2d1cf",
+					"#efeeee"
+				]
+			},
+			"prata": {
+				"role": "neutral",
+				"displayName": "Prata",
+				"canonical": "#BFBFBF",
+				"oklch": "oklch(80.5% 0.000 89.9)",
+				"tonalRamp": [
+					"#0b0b0b",
+					"#262626",
+					"#454545",
+					"#666666",
+					"#898989",
+					"#aeaeae",
+					"#d1d1d1",
+					"#eeeeee"
+				]
+			},
+			"grafite": {
+				"role": "neutral",
+				"displayName": "Grafite",
+				"canonical": "#2C2C2A",
+				"oklch": "oklch(29.2% 0.004 106.6)",
+				"tonalRamp": [
+					"#0b0b0a",
+					"#262625",
+					"#454543",
+					"#666664",
+					"#898987",
+					"#aeaeac",
+					"#d1d1d0",
+					"#eeeeee"
+				]
+			},
+			"marfim": {
+				"role": "neutral",
+				"displayName": "Marfim",
+				"canonical": "#F4F2EE",
+				"oklch": "oklch(96.2% 0.006 84.6)",
+				"tonalRamp": [
+					"#0c0b0a",
+					"#282624",
+					"#464542",
+					"#686662",
+					"#8b8985",
+					"#afaeab",
+					"#d2d1cf",
+					"#efeeee"
+				]
+			},
+			"chumbo": {
+				"role": "neutral",
+				"displayName": "Chumbo",
+				"canonical": "#4B4B4B",
+				"oklch": "oklch(41.3% 0.000 89.9)",
+				"tonalRamp": [
+					"#0b0b0b",
+					"#262626",
+					"#454545",
+					"#666666",
+					"#898989",
+					"#aeaeae",
+					"#d1d1d1",
+					"#eeeeee"
+				]
+			},
+			"ferrugem": {
+				"role": "primary",
+				"displayName": "Ferrugem",
+				"canonical": "#7A4C29",
+				"oklch": "oklch(46.2% 0.080 56.4)",
+				"tonalRamp": [
+					"#170600",
+					"#3f1c00",
+					"#653814",
+					"#895a37",
+					"#ae7d59",
+					"#cea487",
+					"#e4ccbb",
+					"#f6ede6"
+				]
+			},
+			"ferrugem-clara": {
+				"role": "primary",
+				"displayName": "Ferrugem Clara",
+				"canonical": "#94501C",
+				"oklch": "oklch(50.4% 0.111 53.7)",
+				"tonalRamp": [
+					"#1b0400",
+					"#481300",
+					"#703000",
+					"#96521e",
+					"#bd7544",
+					"#db9f78",
+					"#ecc9b3",
+					"#f9ece4"
+				]
+			},
+			"mel": {
+				"role": "primary",
+				"displayName": "Mel",
+				"canonical": "#C98A52",
+				"oklch": "oklch(68.5% 0.106 61.2)",
+				"tonalRamp": [
+					"#190500",
+					"#441700",
+					"#6c3400",
+					"#91561a",
+					"#b77941",
+					"#d5a276",
+					"#e9cbb2",
+					"#f7ece3"
+				]
+			},
+			"cobre-vivo": {
+				"role": "primary",
+				"displayName": "Cobre Vivo",
+				"canonical": "#A76330",
+				"oklch": "oklch(56.6% 0.110 55.0)",
+				"tonalRamp": [
+					"#1b0400",
+					"#471400",
+					"#6f3000",
+					"#95531d",
+					"#bc7644",
+					"#da9f78",
+					"#ebc9b3",
+					"#f8ece4"
+				]
+			},
+			"salvia": {
+				"role": "semantic",
+				"displayName": "Sálvia",
+				"canonical": "#B2E6A1",
+				"oklch": "oklch(87.2% 0.107 138.1)",
+				"tonalRamp": [
+					"#011000",
+					"#093000",
+					"#245210",
+					"#457435",
+					"#689857",
+					"#93bb86",
+					"#c2d9bb",
+					"#e9f1e6"
+				]
+			},
+			"coral": {
+				"role": "semantic",
+				"displayName": "Coral",
+				"canonical": "#FFB7AA",
+				"oklch": "oklch(84.3% 0.086 30.4)",
+				"tonalRamp": [
+					"#190403",
+					"#44150e",
+					"#6c3128",
+					"#915248",
+					"#b87569",
+					"#d69e94",
+					"#e9c8c2",
+					"#f8ebe9"
+				]
+			}
+		},
+		"themes": {
+			"dark": {
+				"bg": "noite",
+				"text": "prata",
+				"accent": "ferrugem",
+				"accentText": "mel"
+			},
+			"light": {
+				"bg": "linho",
+				"text": "grafite",
+				"accent": "ferrugem-clara",
+				"accentText": "ferrugem-clara"
+			}
+		},
+		"typographyMeta": {
+			"display": {
+				"displayName": "Display",
+				"purpose": "Título de seção e nomes do casal; 32px no mobile."
+			},
+			"headline": {
+				"displayName": "Rótulo de seção",
+				"purpose": "Caixa alta ao lado do número da seção, em Mel."
+			},
+			"title": {
+				"displayName": "Título de card",
+				"purpose": "Cormorant Garamond, só dentro de cards; 24px no mobile."
+			},
+			"detail": {
+				"displayName": "Dado de destaque",
+				"purpose": "Data, horário, local; 20px no mobile."
+			},
+			"body": {
+				"displayName": "Corpo",
+				"purpose": "Parágrafos e subtítulos; 15px no mobile."
+			},
+			"body-sm": {
+				"displayName": "Corpo pequeno",
+				"purpose": "Texto secundário em card, Marfim 82%."
+			},
+			"label": {
+				"displayName": "Rótulo",
+				"purpose": "Caixa alta espaçada em Mel; botões usam 12px com letter-spacing 0.4px."
+			}
+		},
+		"shadows": [
+			{
+				"name": "card",
+				"value": "0 14px 40px rgba(0,0,0,.55), inset 0 0 0 1px rgba(255,255,255,.04)",
+				"light": "0 14px 40px rgba(0,0,0,.1), inset 0 0 0 1px rgba(255,255,255,.6)",
+				"purpose": "Todo card."
+			},
+			{
+				"name": "action-primary",
+				"value": "0 14px 32px rgba(0,0,0,.4)",
+				"light": "0 14px 32px rgba(0,0,0,.15)",
+				"purpose": "Botão primário de cobre."
+			},
+			{
+				"name": "action-ghost",
+				"value": "0 10px 28px rgba(0,0,0,.35)",
+				"light": "0 10px 28px rgba(0,0,0,.08)",
+				"purpose": "Botão ghost."
+			},
+			{
+				"name": "glass-overlay",
+				"value": "backdrop-filter: blur(20px) sobre rgba(0,0,0,.45)",
+				"light": "rgba(0,0,0,.25)",
+				"purpose": "Overlay do menu aberto."
+			}
+		],
+		"gradients": [
+			{
+				"name": "action-primary",
+				"value": "linear-gradient(135deg, #a76330, var(--color-secondary))",
+				"purpose": "Fundo do botão primário."
+			},
+			{
+				"name": "action-primary-hover",
+				"value": "linear-gradient(135deg, #d47c33, #b75a18)",
+				"purpose": "Token de hover definido, ainda sem regra aplicada."
+			}
+		],
+		"motion": [
+			{
+				"name": "scroll-reveal",
+				"value": "opacity + translateY(20px), 0.6s ease, atraso aleatório 80–680ms",
+				"purpose": "Entrada de elementos ao ativar a seção."
+			},
+			{
+				"name": "section-fade",
+				"value": "opacity 0.5s ease",
+				"purpose": "Seções inativas ficam invisíveis."
+			},
+			{
+				"name": "ui-state",
+				"value": "0.2s ease",
+				"purpose": "Botões e cards."
+			},
+			{
+				"name": "menu",
+				"value": "0.25s ease",
+				"purpose": "Overlay, burger e botão de tema."
+			},
+			{
+				"name": "marquee",
+				"value": "30s linear infinite",
+				"purpose": "Croquis do dress code; desligado com prefers-reduced-motion."
+			}
+		],
+		"breakpoints": [
+			{
+				"name": "compact",
+				"value": "640px"
+			},
+			{
+				"name": "mobile",
+				"value": "768px"
+			},
+			{
+				"name": "desktop",
+				"value": "769px"
+			}
+		]
+	},
+	"components": [
+		{
+			"name": "Primary Button",
+			"kind": "button",
+			"refersTo": "button-primary",
+			"description": "A única ação principal da tela (Confirmar presença, Abrir no Maps).",
+			"html": "<button class=\"ds-btn-primary\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z\"/></svg>Confirmar presença</button>",
+			"css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; gap:10px; height:46px; padding:8px 22px; border:none; border-radius:50px; background:linear-gradient(135deg,#a76330,#7A4C29); color:#F4F2EE; font:400 12px/1 Inter,system-ui,sans-serif; letter-spacing:0.4px; text-transform:uppercase; box-shadow:0 14px 32px rgba(0,0,0,.4); cursor:pointer; transition:transform .2s ease, background .2s ease, box-shadow .2s ease; } .ds-btn-primary:hover { background:linear-gradient(135deg,#d47c33,#b75a18); } .ds-btn-primary:focus-visible { outline:2px solid #C98A52; outline-offset:3px; } .ds-btn-primary:active { transform:translateY(1px); }"
+		},
+		{
+			"name": "Ghost Button",
+			"kind": "button",
+			"refersTo": "button-ghost",
+			"description": "Alternativa ao lado da primária (Não poderei ir).",
+			"html": "<button class=\"ds-btn-ghost\">Não poderei ir</button>",
+			"css": ".ds-btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:10px; height:46px; padding:8px 22px; border:none; border-radius:50px; background:#4B4B4B; color:#F4F2EE; font:400 12px/1 Inter,system-ui,sans-serif; letter-spacing:0.4px; text-transform:uppercase; box-shadow:0 10px 28px rgba(0,0,0,.35); cursor:pointer; transition:transform .2s ease, background .2s ease; } .ds-btn-ghost:hover { background:#2d2d2b; } .ds-btn-ghost:focus-visible { outline:2px solid #C98A52; outline-offset:3px; }"
+		},
+		{
+			"name": "Icon Button",
+			"kind": "button",
+			"refersTo": "icon-button",
+			"description": "Ação de ícone isolada, como copiar a chave Pix.",
+			"html": "<button class=\"ds-icon-btn\" aria-label=\"Copiar\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z\"/></svg></button>",
+			"css": ".ds-icon-btn { width:40px; height:40px; display:flex; align-items:center; justify-content:center; border-radius:8px; border:1px solid color-mix(in srgb,#7A4C29 20%,transparent); background:transparent; color:#C98A52; cursor:pointer; transition:all .2s ease; } .ds-icon-btn:hover, .ds-icon-btn:active { background:color-mix(in srgb,#7A4C29 10%,transparent); } .ds-icon-btn:focus-visible { outline:2px solid #C98A52; outline-offset:3px; }"
+		},
+		{
+			"name": "Card",
+			"kind": "card",
+			"refersTo": "card",
+			"description": "Container sem fundo próprio: sombra longa e fio interno.",
+			"html": "<article class=\"ds-card\"><h2 class=\"ds-card-title\">Confirmação de presença</h2><p class=\"ds-card-body\">Sua confirmação nos ajuda a preparar tudo com carinho.</p></article>",
+			"css": ".ds-card { background:#1F1F1D; border-radius:14px; padding:24px 20px; display:flex; flex-direction:column; gap:10px; color:#BFBFBF; box-shadow:0 14px 40px rgba(0,0,0,.55), inset 0 0 0 1px rgba(255,255,255,.04); } .ds-card-title { margin:0; font:500 24px/1.2 'Cormorant Garamond',Georgia,serif; color:#BFBFBF; text-align:center; } .ds-card-body { margin:0; font:300 14px/1.7 Inter,system-ui,sans-serif; text-align:center; }"
+		},
+		{
+			"name": "Section Header",
+			"kind": "custom",
+			"refersTo": "typography.headline",
+			"description": "Número Georgia + rótulo Inter caixa alta, seguido do título Display.",
+			"html": "<header class=\"ds-section\"><div class=\"ds-section-head\"><span class=\"ds-section-num\">01</span><span class=\"ds-section-label\">O convite</span></div><h1 class=\"ds-section-title\">Eduardo <i>&amp;</i> Maiara</h1></header>",
+			"css": ".ds-section { background:#1F1F1D; padding:30px 20px; } .ds-section-head { display:flex; align-items:baseline; gap:20px; } .ds-section-num { font:300 19px/1 Georgia,serif; color:color-mix(in srgb,#C98A52 70%,transparent); } .ds-section-label { font:400 24px/1 Inter,system-ui,sans-serif; letter-spacing:3px; text-transform:uppercase; color:#C98A52; } .ds-section-title { margin:35px 0 0; font:300 32px/1.2 Georgia,serif; color:#BFBFBF; } .ds-section-title i { color:#4B4B4B; }"
+		},
+		{
+			"name": "Data Detail",
+			"kind": "custom",
+			"refersTo": "typography.detail",
+			"description": "Rótulo Mel sobre valor em Georgia leve (data, horário, local).",
+			"html": "<div class=\"ds-detail\"><span class=\"ds-detail-label\">Data</span><span class=\"ds-detail-value\">5 de dezembro de 2026</span></div>",
+			"css": ".ds-detail { display:flex; flex-direction:column; gap:8px; } .ds-detail-label { font:400 12px/1 Inter,system-ui,sans-serif; letter-spacing:2px; text-transform:uppercase; color:#C98A52; } .ds-detail-value { font:300 20px/1.2 Georgia,serif; color:#BFBFBF; }"
+		},
+		{
+			"name": "Info Box",
+			"kind": "custom",
+			"refersTo": "info-box",
+			"description": "Aviso gentil com barra lateral de cobre.",
+			"html": "<div class=\"ds-info\"><p>As tatuagens serão realizadas por um profissional experiente em um ambiente seguro e higienizado.</p></div>",
+			"css": ".ds-info { background:color-mix(in srgb,#7A4C29 10%,transparent); padding:20px; border-radius:8px; border-left:3px solid #7A4C29; } .ds-info p { margin:0; font:400 14px/1.6 Inter,system-ui,sans-serif; color:color-mix(in srgb,#BFBFBF 90%,transparent); }"
+		},
+		{
+			"name": "Mobile Menu",
+			"kind": "nav",
+			"refersTo": "navigation",
+			"description": "Itens em tela cheia alinhados à direita, acima do polegar.",
+			"html": "<nav class=\"ds-menu\"><ul><li><a href=\"#\">Convite</a></li><li><a href=\"#\">Dress code</a></li><li><a href=\"#\">Local</a></li><li><a href=\"#\">Presente</a></li></ul></nav>",
+			"css": ".ds-menu { background:rgba(0,0,0,.45); backdrop-filter:blur(20px); padding:24px 16px; } .ds-menu ul { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; align-items:flex-end; } .ds-menu a { font:700 36px/1.2 Inter,system-ui,sans-serif; text-transform:uppercase; color:#BFBFBF; text-decoration:none; transition:color .2s ease; } .ds-menu a:hover { color:#C98A52; } .ds-menu a:focus-visible { outline:2px solid #C98A52; outline-offset:3px; }"
+		}
+	],
+	"narrative": {
+		"northStar": "Noite de Cobre",
+		"overview": "Uma festa à noite, todos de preto, iluminada por luz quente de vela. O fundo é quase preto (no tema escuro) ou linho cru (no claro); o único calor da página é o cobre, que aparece em rótulos, números de seção e no botão que importa. Tudo o mais é cinza neutro. A foto de abertura do casal é preto e branco no tema escuro e colorida no claro, sob um véu na cor do fundo.\n\nO sistema é **refinado e contido**: a tipografia carrega a hierarquia. Títulos serifados (Georgia, Cormorant Garamond) em peso leve contra um Inter fino de corpo, rótulos em caixa alta com letras espaçadas. Componentes são poucos e discretos: cards sem fundo próprio, só sombra e um fio interno; botões em pílula. A densidade é baixa, uma ideia por tela, com scroll-snap entre seções de tela cheia no celular.\n\nO movimento é suave e lento: elementos sobem 20px e aparecem conforme a seção entra em foco, com atrasos aleatórios que fazem a página \"acender\" aos poucos, como velas.",
+		"keyCharacteristics": [
+			"Escuro e quente: neutros + um único matiz de cobre.",
+			"Serifas leves para nomes, títulos e dados; Inter fino para leitura.",
+			"Profundidade por sombra difusa, não por superfícies coloridas.",
+			"Dois temas completos (escuro e claro), com logos próprios para cada um.",
+			"Mobile é o palco; desktop é só a tela de passagem com QR code."
+		],
+		"rules": [
+			{
+				"name": "The One Copper Rule",
+				"body": "O cobre é o único matiz da interface. Qualquer cor nova precisa ser um neutro ou uma mistura (`color-mix`) do cobre existente.",
+				"section": "colors"
+			},
+			{
+				"name": "The Mel-for-Text Rule",
+				"body": "No tema escuro, Ferrugem sobre Noite dá 2,3:1 e reprova AA. Texto e ícone em cobre usam sempre `--color-accent-text` (Mel); Ferrugem fica para bordas, tintas e gradiente.",
+				"section": "colors"
+			},
+			{
+				"name": "The Twin Theme Rule",
+				"body": "Todo token novo é definido nos dois blocos de tema. Imagem com versão clara/escura usa o par `.logo-dark` / `.logo-light`.",
+				"section": "colors"
+			},
+			{
+				"name": "The Three Voices Rule",
+				"body": "Georgia para títulos e dados, Cormorant só em título de card, Inter para todo o resto. Não introduzir uma quarta família.",
+				"section": "typography"
+			},
+			{
+				"name": "The Light Weight Rule",
+				"body": "Texto corrido e títulos ficam em 300. Peso alto só no menu e em `<b>` de ênfase.",
+				"section": "typography"
+			},
+			{
+				"name": "The Candlelight Rule",
+				"body": "Sombras são escuras e difusas, nunca coloridas nem duras. Nada brilha além do gradiente de cobre do botão primário.",
+				"section": "elevation"
+			}
+		],
+		"dos": [
+			"Do usar `--color-accent-text` (Mel) para qualquer texto ou ícone em cobre.",
+			"Do definir todo token novo nos dois temas (`:root[data-theme='dark']` e `'light'`).",
+			"Do montar seções novas com `<app-section>` (número + rótulo + título Georgia + subtítulo).",
+			"Do reservar o botão primário de cobre para uma única ação principal por tela.",
+			"Do manter títulos e corpo em peso 300 e rótulos em caixa alta com letter-spacing 2–3px.",
+			"Do usar as classes compartilhadas de `src/styles.scss` e sobrescrever com seletor local."
+		],
+		"donts": [
+			"Don't usar Ferrugem (#7A4C29) como cor de texto no tema escuro.",
+			"Don't introduzir um segundo matiz de acento; Sálvia e Coral são só para comodidades.",
+			"Don't redefinir `.card`, `.body-text`, `.action`, `.links`, `.card-title` ou `.material-symbols-rounded` dentro de um componente.",
+			"Don't usar sombras coloridas ou duras; profundidade é sombra escura e difusa.",
+			"Don't adicionar uma quarta família tipográfica.",
+			"Don't criar animação contínua sem respeitar `prefers-reduced-motion`."
+		]
+	}
+}
