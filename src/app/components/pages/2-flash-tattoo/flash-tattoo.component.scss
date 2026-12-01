@@ -16,6 +16,9 @@
 			display: flex;
 			flex-direction: column;
 			gap: 12px;
+			// Folga abaixo do botão: com o scroll snap, sem ela a seção seguinte
+			// entrava assim que o botão aparecia.
+			padding-bottom: 50px;
 
 			.action {
 				padding: 12px 10px;
