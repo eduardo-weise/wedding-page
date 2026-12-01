@@ -25,7 +25,7 @@
 		position: absolute;
 		inset: 0;
 		z-index: 0;
-		background-image: url('/assets/photos/black-and-white/photo-h.avif');
+		background-image: url('/assets/photos/black-and-white/photo-h.JPEG');
 		background-repeat: no-repeat;
 		background-position: center;
 		background-size: cover;
@@ -142,7 +142,7 @@
 
 // Tema claro: mesma foto, versão colorida.
 :host-context([data-theme='light']) .save-the-date .hero-photo {
-	background-image: url('/assets/photos/color/photo-h.avif');
+	background-image: url('/assets/photos/color/photo-h.JPEG');
 }
 
 @media (max-width: 768px) {
@@ -150,7 +150,7 @@
 		min-height: 100vh;
 
 		.hero-photo {
-			background-image: url('/assets/photos/black-and-white/photo-v.avif');
+			background-image: url('/assets/photos/black-and-white/photo-v.JPEG');
 		}
 
 		.session-qr {
@@ -178,7 +178,7 @@
 	}
 
 	:host-context([data-theme='light']) .save-the-date .hero-photo {
-		background-image: url('/assets/photos/color/photo-v.avif');
+		background-image: url('/assets/photos/color/photo-v.JPEG');
 	}
 }
 
