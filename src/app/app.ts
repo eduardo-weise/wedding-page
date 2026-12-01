@@ -35,6 +35,7 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
 	title = 'Casamento Eduardo & Maiara';
 	qrDataUrl?: SafeResourceUrl;
 	isMobile = false;
+	private qrLoading = false;
 	private resizeListener?: () => void;
 	private lastTouchEnd = 0;
 
@@ -71,14 +72,27 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
 	ngAfterViewInit(): void {
 		// Apenas gera QR code se não for mobile
 		if (!this.isMobile) {
-			this.qr.generateForCurrentUrl()
-				.then(svg => {
-					this.qrDataUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
-						`data:image/svg+xml;utf8,${encodeURIComponent(svg)}`
-					);
-					this.cdr.detectChanges();
-				});
+			this.ensureQrCode();
 		}
+	}
+
+	// Gera o QR uma única vez. Também é chamado ao passar de mobile para desktop
+	// (janela redimensionada): sem isso, quem abria com a janela estreita e depois
+	// alargava ficava sem QR.
+	private ensureQrCode(): void {
+		if (this.qrDataUrl || this.qrLoading) {
+			return;
+		}
+
+		this.qrLoading = true;
+		this.qr.generateForCurrentUrl()
+			.then(svg => {
+				this.qrDataUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
+					`data:image/svg+xml;utf8,${encodeURIComponent(svg)}`
+				);
+				this.cdr.detectChanges();
+			})
+			.finally(() => (this.qrLoading = false));
 	}
 
 	ngOnDestroy(): void {
@@ -99,6 +113,10 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
 		// Se mudou de desktop para mobile ou vice-versa, recarrega a página
 		if (wasMobile !== this.isMobile && wasMobile !== undefined) {
 			this.cdr.detectChanges();
+
+			if (!this.isMobile) {
+				this.ensureQrCode();
+			}
 		}
 	}
 
