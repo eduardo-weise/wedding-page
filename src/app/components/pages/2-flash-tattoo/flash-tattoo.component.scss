@@ -12,6 +12,16 @@
 			font-weight: 300;
 		}
 
+		.flash-envio {
+			display: flex;
+			flex-direction: column;
+			gap: 12px;
+
+			.action {
+				padding: 12px 10px;
+			}
+		}
+
 		.pinterest-card {
 			display: flex;
 			flex-direction: column;

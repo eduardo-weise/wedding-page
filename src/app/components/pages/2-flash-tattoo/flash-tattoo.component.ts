@@ -20,6 +20,13 @@ export class FlashTattooComponent implements AfterViewInit, OnDestroy {
 	];
 	pinterestBoardUrl = 'https://br.pinterest.com/maiaracbertoldo/flash-tattoo-maidu-casamento/';
 	flashAvisos = 'As tatuagens serão realizadas por um profissional experiente em um ambiente seguro e higienizado.';
+	flashEnvioTexto = 'Já escolheu a sua? Envie a imagem para a tatuadora antes do casamento: assim ela adianta o decalque e você tatua mais rápido na festa.';
+	numeroTatuadora = '5555999015286';
+	mensagemTatuadora = 'Oi! Sou convidado(a) do casamento do Eduardo e da Maiara e gostaria de enviar a flash tattoo que escolhi. Segue a imagem:';
+
+	get whatsappTatuadora(): string {
+		return `https://wa.me/${this.numeroTatuadora}?text=${encodeURIComponent(this.mensagemTatuadora)}`;
+	}
 
 	constructor(
 		private readonly renderer: Renderer2,

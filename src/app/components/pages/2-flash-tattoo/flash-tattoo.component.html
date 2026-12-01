@@ -39,5 +39,25 @@
 		>
 			<p>{{ flashAvisos }}</p>
 		</div>
+
+		<div
+			class="flash-envio"
+			appScrollReveal
+			[revealDelayMin]="280"
+			[revealDelayMax]="720"
+			[revealOnce]="false"
+		>
+			<p class="body-text">{{ flashEnvioTexto }}</p>
+			<div class="links">
+				<a
+					class="action action--primary"
+					[href]="whatsappTatuadora"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					ENVIAR MINHA FLASH
+				</a>
+			</div>
+		</div>
 	</div>
 </app-section>
